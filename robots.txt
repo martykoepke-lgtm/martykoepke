@@ -2,3 +2,7 @@ User-agent: *
 Allow: /
 
 Sitemap: https://martykoepke.com/sitemap.xml
+
+# AI content file
+# See https://llmstxt.org for specification
+# LLMs-Txt: https://martykoepke.com/llms.txt

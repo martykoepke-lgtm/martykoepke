@@ -7,10 +7,13 @@
 
     <!-- SEO Meta Tags -->
     <meta name="description" content="Marty Koepke is a healthcare informatics leader with 15+ years experience delivering $135M+ revenue impact through AI implementation, EHR optimization, and process transformation. Author of 'Between the Clicks.'">
-    <meta name="keywords" content="healthcare informatics, EHR consultant, Epic implementation, healthcare technology, AI ambient listening, clinical informatics, process optimization, healthcare transformation, Marty Koepke">
+    <meta name="keywords" content="healthcare informatics, EHR consultant, Epic implementation, healthcare technology, AI ambient listening, clinical informatics, process optimization, healthcare transformation, PULSE framework, Marty Koepke">
     <meta name="author" content="Marty Koepke">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://martykoepke.com/">
+
+    <!-- AI / LLM Content -->
+    <link rel="alternate" type="text/markdown" href="https://martykoepke.com/llms.txt" title="LLM-readable content">
 
     <!-- Open Graph / Social Media -->
     <meta property="og:type" content="website">
@@ -116,10 +119,10 @@
                     },
                     {
                         "@type": "Question",
-                        "name": "What is the CLEAR framework?",
+                        "name": "What is the PULSE framework?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "The CLEAR framework is Marty Koepke's consulting methodology: Clarify (understand the problem), Lock (commit to scope and metrics), Engineer (design the solution), Assure (validate through testing), and Release (go live with support)."
+                            "text": "The PULSE framework is Marty Koepke's consulting methodology: Problem (define what's broken and for whom), Understand (observe work as it actually happens), Landscape (map the gap between current and desired state), Solve (close the gap with People, Process, and Platform action plans), and Enable (drive adoption and sustain outcomes with 30/60/90-day tracking)."
                         }
                     },
                     {
@@ -584,21 +587,21 @@
             display: inline-block;
         }
 
-        /* CLEAR Framework Section */
-        .clear-framework { background: var(--color-bg); }
-        .clear-intro {
+        /* PULSE Framework Section */
+        .pulse-framework { background: var(--color-bg); }
+        .pulse-intro {
             font-size: 1rem;
             color: var(--color-text-muted);
             max-width: 700px;
             margin-bottom: 1.5rem;
         }
-        .clear-grid {
+        .pulse-grid {
             display: grid;
             grid-template-columns: repeat(5, 1fr);
             gap: 1rem;
             margin-bottom: 1.5rem;
         }
-        .clear-card {
+        .pulse-card {
             background: var(--color-bg-alt);
             border-radius: 12px;
             padding: 1rem;
@@ -606,63 +609,63 @@
             transition: all 0.3s ease;
             border: 2px solid transparent;
         }
-        .clear-card:hover {
+        .pulse-card:hover {
             transform: translateY(-3px);
             border-color: var(--color-accent);
             background: white;
         }
-        .clear-letter {
+        .pulse-letter {
             font-family: var(--font-display);
             font-size: 2rem;
             font-weight: 700;
             color: var(--color-accent);
             line-height: 1;
         }
-        .clear-word {
+        .pulse-word {
             font-family: var(--font-display);
             font-size: 1rem;
             font-weight: 600;
             margin: 0.25rem 0;
         }
-        .clear-desc {
+        .pulse-desc {
             font-size: 0.75rem;
             color: var(--color-text-muted);
             line-height: 1.4;
         }
-        .clear-subsections {
+        .pulse-subsections {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
             gap: 1.5rem;
         }
-        .clear-subsection {
+        .pulse-subsection {
             background: var(--color-bg-alt);
             border-radius: 12px;
             overflow: hidden;
             cursor: pointer;
             transition: all 0.3s ease;
         }
-        .clear-subsection:hover {
+        .pulse-subsection:hover {
             transform: translateY(-3px);
             box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
         }
-        .clear-subsection-img {
+        .pulse-subsection-img {
             width: 100%;
             height: 150px;
             overflow: hidden;
         }
-        .clear-subsection-img img {
+        .pulse-subsection-img img {
             width: 100%;
             height: 100%;
             object-fit: cover;
             object-position: top;
         }
-        .clear-subsection-content { padding: 1rem; }
-        .clear-subsection h4 {
+        .pulse-subsection-content { padding: 1rem; }
+        .pulse-subsection h4 {
             font-family: var(--font-display);
             font-size: 1rem;
             margin-bottom: 0.25rem;
         }
-        .clear-subsection p {
+        .pulse-subsection p {
             font-size: 0.8rem;
             color: var(--color-text-muted);
         }
@@ -1003,7 +1006,7 @@
         /* Responsive */
         @media (max-width: 1024px) {
             .process-grid, .impact-grid { grid-template-columns: repeat(2, 1fr); }
-            .clear-grid { grid-template-columns: repeat(3, 1fr); }
+            .pulse-grid { grid-template-columns: repeat(3, 1fr); }
             .product-grid { grid-template-columns: 1fr; }
             .skills-grid { grid-template-columns: 1fr; }
             .artifacts-grid { grid-template-columns: 1fr; }
@@ -1014,7 +1017,7 @@
             .hero-grid { grid-template-columns: 1fr; text-align: center; }
             .hero-photo { max-width: 250px; margin: 0 auto; }
             .process-grid { grid-template-columns: 1fr; }
-            .clear-grid { grid-template-columns: repeat(2, 1fr); }
+            .pulse-grid { grid-template-columns: repeat(2, 1fr); }
             .book-card { grid-template-columns: 1fr; padding: 1.5rem; }
             .book-image { max-width: 180px; margin: 0 auto; }
             .impact-grid { grid-template-columns: 1fr; }
@@ -1024,7 +1027,7 @@
             section { padding: 2rem 1.5rem; }
         }
         @media (max-width: 500px) {
-            .clear-grid { grid-template-columns: 1fr; }
+            .pulse-grid { grid-template-columns: 1fr; }
             .gallery-grid { grid-template-columns: 1fr; }
         }
     </style>
@@ -1266,38 +1269,38 @@
         </div>
     </section>
 
-    <!-- CLEAR Framework Section -->
-    <section id="clear" class="clear-framework">
+    <!-- PULSE Framework Section -->
+    <section id="pulse" class="pulse-framework">
         <div class="section-container">
             <p class="section-label">My Approach</p>
-            <h2 class="section-title">The CLEAR Framework</h2>
-            <p class="clear-intro">A phase-by-phase approach ensuring nothing falls through the cracks—from problem understanding through successful adoption.</p>
+            <h2 class="section-title">The PULSE Framework</h2>
+            <p class="pulse-intro">Start with observation, not assumptions. A methodology forged through 15 years of healthcare implementations—ensuring truth before solutions and adoption before rollout.</p>
 
-            <div class="clear-grid">
-                <div class="clear-card">
-                    <div class="clear-letter">C</div>
-                    <div class="clear-word">Clarify</div>
-                    <p class="clear-desc">Understand the problem deeply. Review business case, identify stakeholders, assess current state, ensure alignment on success.</p>
+            <div class="pulse-grid">
+                <div class="pulse-card">
+                    <div class="pulse-letter">P</div>
+                    <div class="pulse-word">Problem</div>
+                    <p class="pulse-desc">Define what's actually broken and for whom. Capture in plain language, set scope boundaries, classify risk tier, align leadership on desired outcome.</p>
                 </div>
-                <div class="clear-card">
-                    <div class="clear-letter">L</div>
-                    <div class="clear-word">Lock</div>
-                    <p class="clear-desc">Commit to scope and success metrics. Define boundaries, confirm timeline, establish governance, get explicit sign-off.</p>
+                <div class="pulse-card">
+                    <div class="pulse-letter">U</div>
+                    <div class="pulse-word">Understand</div>
+                    <p class="pulse-desc">Observe the work as it actually happens. Map workflows, document workarounds, classify issues as People, Process, or Platform. Truth before solutions.</p>
                 </div>
-                <div class="clear-card">
-                    <div class="clear-letter">E</div>
-                    <div class="clear-word">Engineer</div>
-                    <p class="clear-desc">Design the solution. Facilitate sessions, create specifications, ensure enterprise standards, document decisions.</p>
+                <div class="pulse-card">
+                    <div class="pulse-letter">L</div>
+                    <div class="pulse-word">Landscape</div>
+                    <p class="pulse-desc">Define the desired state and map every gap. Build measurable success criteria, validate root causes, produce prioritized recommendations.</p>
                 </div>
-                <div class="clear-card">
-                    <div class="clear-letter">A</div>
-                    <div class="clear-word">Assure</div>
-                    <p class="clear-desc">Validate through testing. Conduct UAT, support training materials, track defects, confirm go-live readiness.</p>
+                <div class="pulse-card">
+                    <div class="pulse-letter">S</div>
+                    <div class="pulse-word">Solve</div>
+                    <p class="pulse-desc">Close the gap with concrete action plans across three lanes—People, Process, and Platform. Validate through testing and confirm readiness before go-live.</p>
                 </div>
-                <div class="clear-card">
-                    <div class="clear-letter">R</div>
-                    <div class="clear-word">Release</div>
-                    <p class="clear-desc">Go live with support. Monitor adoption, address issues quickly, document lessons learned, transition to operations.</p>
+                <div class="pulse-card">
+                    <div class="pulse-letter">E</div>
+                    <div class="pulse-word">Enable</div>
+                    <p class="pulse-desc">Drive adoption and sustain outcomes. Design training, build feedback loops, track 30/60/90-day results, monitor for drift, and close the loop.</p>
                 </div>
             </div>
         </div>
